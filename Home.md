@@ -17,7 +17,8 @@
 
 # 参考資料
 
-- 楽しく学ぶ　Unity2D超入門講座
-- たのしい2Dゲームの作り方 Unityではじめるゲーム開発入門
-- Unityの教科書
+- 書籍
+  - 楽しく学ぶ　Unity2D超入門講座
+  - たのしい2Dゲームの作り方 Unityではじめるゲーム開発入門
+  - Unityの教科書
 - [昨年度の授業内容](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki)
