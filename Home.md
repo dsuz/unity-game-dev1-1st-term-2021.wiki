@@ -13,8 +13,8 @@
 
 ## 関連ページ
 
-- [C#（言語）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
-- [プログラム演習の授業内容](https://github.com/dsuz/programming-exercise-2021/wiki)
+- [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2021/wiki)
+- [プログラム演習のカリキュラム](https://github.com/dsuz/programming-exercise-2021/wiki)
 - [Unity Learning Materials](https://learning.unity3d.jp/)
 
 ## 参考資料
