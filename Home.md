@@ -1,4 +1,6 @@
-# 第１ターム
+# Unity ゲーム開発
+
+## 第１ターム
 
 テーマ：ブロック崩し（物理エンジンを利用したゲーム）
 
@@ -9,13 +11,13 @@
 - [5th-week](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki/5th-week) - オブジェクトを取得する (GameObject.Find)、コンポーネントを取得する(GetComponent)
 - [6th-week](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki/6th-week) - UI (Text)、様々な機能を追加する
 
-# 関連ページ
+## 関連ページ
 
 - [C#（言語）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
 - [プログラム演習の授業内容](https://github.com/dsuz/programming-exercise-2021/wiki)
 - [Unity Learning Materials](https://learning.unity3d.jp/)
 
-# 参考資料
+## 参考資料
 
 - 書籍
   - 楽しく学ぶ　Unity2D超入門講座
