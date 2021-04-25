@@ -7,7 +7,7 @@
 1. 新しいプロジェクトを作り、[Unity Playground](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-playground-109917) をインポートする
 2. 以下の内容を学ぶ
    1. [Unity Playground を始める](http://bboydaisuke.wp.xdomain.jp/2021/04/25/playground/)
-   2. [Playground リファレンス ガイド](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide/)
+   2. [Playground リファレンス ガイド](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-1/)
 
 # 参考資料
 
