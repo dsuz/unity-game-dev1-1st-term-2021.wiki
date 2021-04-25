@@ -19,4 +19,4 @@
 
 # 課題
 
-Unity Playground を使ってゲームを作り、[gyazo.com](https://gyazo.com/) を使って GIF 動画を撮影し、動画の URL を提出してください。gyazo で撮影できる時間は 7 秒です。
+Unity Playground を使ってゲームを作り、[gyazo.com](https://gyazo.com/) を使って GIF 動画を撮影して、動画の URL を提出してください。gyazo で撮影できる時間は 7 秒です。
