@@ -4,7 +4,7 @@
 
 テーマ：ブロック崩し（物理エンジンを利用したゲーム）
 
-- 1st-week - Unity Playground で Unity の基本操作を学ぶ
+- [[1st-week]] - Unity Playground で Unity の基本操作を学ぶ
 - [2nd-week](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki/2nd-week) - 物理エンジン (Rigidbody)・当たり判定 (Collider)・絵（画像）を表示する（スプライト）
 - [3rd-week](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki/3rd-week) - タグ・プレハブ・トリガー・親子関係（Transform・Hierarchy）
 - [4th-week](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki/4th-week) - 音を鳴らす (Audio Source), 絵（画像）を表示する（スプライト）
