@@ -1,0 +1,22 @@
+# 今回のテーマ
+
+- Unity Playground を使ってゲームを作りながら Unity Editor の操作方法を学ぶ
+
+# プロジェクトの準備
+
+1. 新しいプロジェクトを作り、[Unity Playground](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-playground-109917) をインポートする
+2. 以下の内容を学ぶ
+   1. [Unity Playground を始める](http://bboydaisuke.wp.xdomain.jp/2021/04/25/playground/)
+   2. [Playground リファレンス ガイド](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide/)
+
+# 参考資料
+
+- Unity の教科書
+  1. 基本的な Unity Editor の使い方 → 1-4 Unity の画面構成を知ろう
+  2. コライダーとトリガー → 6-3 Physics について学ぼう
+  3. タグ → 8-5-3  Tag を使ってアイテムの種類を判別する
+  4. プレハブ → 5-7 Prefab と工場の作り方を学ぼう
+
+# 課題
+
+Unity Playground を使ってゲームを作り、[gyazo.com](https://gyazo.com/) を使って GIF 動画を撮影し、動画の URL を提出してください。gyazo で撮影できる時間は 7 秒です。
