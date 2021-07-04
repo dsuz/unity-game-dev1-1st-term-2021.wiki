@@ -25,4 +25,4 @@
   - Unityの教科書
 - [昨年度の授業内容](https://github.com/dsuz/unity-game-dev1-1st-term-2020/wiki)
 
-[第2タームへ進む](https://github.com/dsuz/unity-game-dev1-2nd-term-2020/wiki)
+[第2タームへ進む](https://github.com/dsuz/unity-game-dev1-2nd-term-2021/wiki)
