@@ -4,8 +4,11 @@
 
 # プロジェクトの準備
 
-1. 新しいプロジェクトを作り、[Unity Playground](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-playground-109917) をインポートする
-2. 以下の内容を学ぶ
+1. 新しいプロジェクトを作る
+   - プロジェクト テンプレートは 2D を選ぶ
+
+2. プロジェクトに [Unity Playground](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-playground-109917) をインポートする
+3. 以下の内容を学ぶ
    1. [Unity Playground を始める](http://bboydaisuke.wp.xdomain.jp/2021/04/25/playground/)
    2. [Playground リファレンス ガイド 1/2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-1/)
    3. [Playground リファレンス ガイド 2/2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-2/)
@@ -20,9 +23,12 @@
 - Unity 2D 超入門講座
   - 基本的な Unity Editor の使い方 → 2.2 画面の説明
   - コライダーとトリガー → 4.4 衝突の機能をアタッチする
-  - タグ → 
   - プレハブ → 8.1 プレハブって何？
 
 # 課題（10点）
 
-Unity Playground を使ってゲームを作り、[gyazo.com](https://gyazo.com/) を使って GIF 動画を撮影して、動画の URL を提出してください。gyazo で撮影できる時間は 7 秒です。
+Unity Playground を使ってゲームを作り、[gyazo.com](https://gyazo.com/) を使って GIF 動画をキャプチャし、**動画の URL を**提出せよ。gyazo で撮影できる時間は 7 秒であることに留意すること。
+
+もっと長い動画を提出したい場合はキャプチャした動画をどこかにアップロードし、**動画の URL を**提出せよ。
+
+注意）動画ファイルそのものを提出しないこと。動画ファイルではなく、アップロードされた動画の URL を提出すること。
